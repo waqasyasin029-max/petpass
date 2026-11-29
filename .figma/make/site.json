@@ -1,0 +1,11 @@
+{
+  "title": "Petpass",
+  "description": "Organize and track pet travel preparations with a personalized timeline for international flights between New York and London, ensuring smooth and safe journeys.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
